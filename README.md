@@ -1,4 +1,4 @@
-# Fault Detection & Diagnosis in Chemical Processes using Machine Learning
+# Fault Detection & Performance Analysis of Chemical Process using Machine Learning
 
 A machine learning pipeline for **fault detection, fault classification, and efficiency-loss prediction** in a multi-reactor chemical process using time-series sensor data.
 
